@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--youtushop-952o995k.com/sitemap.xml
